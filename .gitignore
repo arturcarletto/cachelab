@@ -1,0 +1,21 @@
+# Node / frontend
+cachelab-frontend/node_modules/
+cachelab-frontend/dist/
+cachelab-frontend/.vite/
+cachelab-frontend/.turbo/
+cachelab-frontend/*.log
+
+# Java / backend
+cachelab-backend/target/
+cachelab-backend/.mvn/wrapper/maven-wrapper.jar
+cachelab-backend/.idea/
+cachelab-backend/.project
+cachelab-backend/.classpath
+
+# IDEs
+.vscode/
+.idea/
+
+# SO
+.DS_Store
+Thumbs.db

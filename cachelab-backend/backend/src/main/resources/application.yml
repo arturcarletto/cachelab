@@ -1,0 +1,31 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/cachelabdb
+    username: cachelab
+    password: cachelab
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+server:
+  port: 8080
+
+cachelab:
+  scenario: default
+  endpoints:
+    products-by-id:
+      enabled: true
+      ttl-seconds: 60
+    customers-by-id:
+      enabled: true
+      ttl-seconds: 120
+    orders-by-id:
+      enabled: false
